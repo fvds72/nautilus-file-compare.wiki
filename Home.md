@@ -1,1 +1,2 @@
-Welcome to the nautilus-file-compare wiki!
+## Description
+This is a development of a file/folder-compare extension for a Gnome Files/Nautilus. Select a file or folder and select as source . 
